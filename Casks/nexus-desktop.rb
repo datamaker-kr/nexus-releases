@@ -1,6 +1,6 @@
 cask "nexus-desktop" do
-  version "0.1.0"
-  sha256 "5811e26a55d40f7837c789d50c3f497a0b38784444f9be80d8c6d6fb96507891"
+  version "0.1.1"
+  sha256 "e5b3132df0a64df701f8f895cb895fcb78af3ff153be50af9ca9459357668d1e"
 
   url "https://github.com/datamaker-kr/nexus-releases/releases/download/desktop-v#{version}/Nexus-#{version}-macos-universal.zip"
   name "Nexus"
