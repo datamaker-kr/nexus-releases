@@ -8,7 +8,7 @@ cask "nexus-desktop" do
   homepage "https://github.com/datamaker-kr/nexus-releases"
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Nexus.app"
 end
