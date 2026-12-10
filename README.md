@@ -13,6 +13,8 @@ brew tap datamaker-kr/nexus-releases https://github.com/datamaker-kr/nexus-relea
 brew install --cask nexus-desktop
 ```
 
+When Homebrew refuses the tap as untrusted, run `brew trust datamaker-kr/nexus-releases` and install again.
+
 Without Homebrew, download `Nexus-<version>-macos-universal.zip` from [Releases](https://github.com/datamaker-kr/nexus-releases/releases), unpack it, and move `Nexus.app` to Applications.
 
 ## Updates
